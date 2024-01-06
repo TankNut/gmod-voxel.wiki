@@ -1,3 +1,9 @@
+## Workshop support
+
+Because of a recent change to the whitelist, we can upload models straight to the workshop!
+
+The game will automatically load any models it finds in `data_static/voxel/` and `data/voxel/` with the latter overriding the former. **This means that players can potentially save their models to the server and have it replace built-in ones, write your addons with the assumption that things like attachments aren't guaranteed. You've been warned.**
+
 ## Entities
 
 For entities the creation process is fairly straightforward, simply basing your entity off of either `voxel_base_static` for models that won't ever change or `voxel_base_dynamic` for models that might change after creation.
