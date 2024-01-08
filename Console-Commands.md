@@ -5,6 +5,7 @@
 
 ## Console Variables
 
-* `voxel_debug` - Enables some debug options. Most notably it always forces the crosshair to be enabled for weapons, allowing you to see how accurate weapons are at a glance.
+* `voxel_debug` - Enables some debug options. Most notably it always forces the crosshair to be enabled for weapons, allowing you to see how accurate they are at a glance.
+* `voxel_ammo_infinite` - Enables infinite reserve ammo for `spades_base` weapons
 
 There are a number of console variables not listed here, those are mainly used by the editor and don't have to be manually changed, though you still can if you'd like for any reason.
